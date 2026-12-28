@@ -42,7 +42,7 @@ public final class NpcAssist extends Module {
 		float charge = client.player.getAttackStrengthScale(0.0F);
 		if (charge >= chargeThreshold && charge <= 1.00F) {
 			// Use Minecraft's ordinary attack input path rather than constructing packets.
-			client.startAttack();
+			client.gameMode.attack(client.player, target);
 		}
 	}
 }
